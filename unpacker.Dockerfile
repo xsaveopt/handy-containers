@@ -1,6 +1,7 @@
 FROM alpine:3
 
-RUN apk add --no-cache \
+RUN apk upgrade --no-cache \
+ && apk add --no-cache \
     7zip \
     bzip2 \
     gzip \
